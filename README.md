@@ -1,2 +1,1 @@
-# Ella-Nuts-and-Oil
-A small e-commerce platfrom where product are sell to consumer, and make payment online with a paystack payment system
+A small e-commerce platform where products are sold to consumers, with online payments processed through the Paystack payment system.
